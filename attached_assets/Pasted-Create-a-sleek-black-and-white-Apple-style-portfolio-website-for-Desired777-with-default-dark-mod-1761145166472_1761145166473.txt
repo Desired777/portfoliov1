@@ -1,0 +1,49 @@
+Create a sleek, black-and-white Apple-style portfolio website for Desired777 with **default dark mode**.
+
+Top: Floating fixed nav bar with rounded corners, subtle glow, smooth animations. Links: About, Skills, Experience, Projects, Contact. Include a dark/light mode toggle with smooth animation. Navbar should be full-width, stylish, animated, and floating.
+
+At the top, show the name **"Desired777"** with a **typing animation** that plays once on load.
+
+About Section: Frosted-glass card with rounded corners, glow, clean spacing, and smooth entrance animation. Text: 
+"Hi! I’m Desired777 — I make games using LUA and help develop fun projects. I also love UI and web development, making clean and smooth designs."
+
+Skills Section: Horizontal frosted-glass cards with rounded corners, glow, spacing, and hover animations. Include React, Vite, Lua, HTML, CSS, JS. Use Apple emojis or fitting icons. Cards should animate on hover with subtle glow and scale.
+
+Experience Section: Timeline scroll-down format. Each card has frosted-glass, rounded corners, glowing outlines, and smooth scroll animations. **Chronological order (oldest to newest)**:
+- **Lua Scripting (2022–Present)** — Making scripts for fun and learning new stuff.  
+- **Crunchy Orc – Employee (2023–2024)** — Helped make games and learned teamwork.  
+- **Co-Founder of Axiom Interactive (2025–Present)** — Working on Roblox games, scripts, and web stuff.  
+Keep descriptions casual and easy to read.
+
+Projects Section: Frosted-glass cards, rounded corners, subtle glow on hover, clean black-and-white style. Include only:
+- **Axiom Interactive** — New Roblox development studio, making fun and immersive games.  
+- **This Portfolio Website** — Built by me with clean design, smooth animations, and glassy effects.  
+Descriptions should be simple, casual, and easy to understand.
+
+Contact Section: Frosted-glass card with rounded corners, glow outline, animated focus on fields. Include exact Web3Forms code:
+<form action="https://api.web3forms.com/submit" method="POST" id="form">
+  <input type="hidden" name="access_key" value="1a6dc7aa-9a8b-44eb-9707-ce40cc8aa422">
+  <input type="hidden" name="subject" value="New Submission from Web3Forms">
+  <input type="hidden" name="from_name" value="Desired777 Portfolio">
+  <input type="hidden" name="redirect" value="https://web3forms.com/success">
+  <input type="checkbox" name="botcheck" style="display: none;">
+  <input type="text" name="name" required placeholder="Your Name">
+  <input type="email" name="email" required placeholder="Your Email">
+  <textarea name="message" required placeholder="Your Message"></textarea>
+  <button type="submit">Submit Form</button>
+</form>
+
+Footer: No profile picture. Just a centered text:  
+**"Made with ❤️"**  
+Use frosted-glass, glow, and rounded corners. Keep it minimal and animated on hover.
+
+Design Notes:
+- **Default dark mode**.  
+- Fully responsive on Apple, Android, Windows, Mac, and desktop.  
+- Smooth scrolling and animated buttons.  
+- Rounded corners and glow outlines everywhere.  
+- Subtle gradients and accents allowed.  
+- Use SF Pro or similar Apple-style font.  
+- Minimalist, modern, and polished Apple look.  
+- Navbar and buttons fully functional and animated.  
+- Keep spacing clean and layout balanced.
