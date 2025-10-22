@@ -11,9 +11,9 @@ const skills = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="min-h-screen flex items-center justify-center px-4 py-24" data-testid="section-skills">
-      <div className="max-w-6xl w-full">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-12 text-foreground" data-testid="text-skills-heading">
+    <section id="skills" className="py-16 px-4" data-testid="section-skills">
+      <div className="max-w-6xl w-full mx-auto">
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-8 text-foreground" data-testid="text-skills-heading">
           Skills
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">

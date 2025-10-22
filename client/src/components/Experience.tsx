@@ -20,9 +20,9 @@ const experiences = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="min-h-screen flex items-center justify-center px-4 py-24" data-testid="section-experience">
-      <div className="max-w-4xl w-full">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-16 text-foreground" data-testid="text-experience-heading">
+    <section id="experience" className="py-16 px-4" data-testid="section-experience">
+      <div className="max-w-4xl w-full mx-auto">
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-10 text-foreground" data-testid="text-experience-heading">
           Experience
         </h2>
         <div className="relative">
